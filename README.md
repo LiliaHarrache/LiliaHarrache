@@ -12,8 +12,6 @@
 
 ---
 
-<img align="right" alt="Coding gif" width="280" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
 ### 👩‍💻 About Me
 
 ```python
@@ -33,7 +31,7 @@ class Lilia:
     goal      = "Learning, building, and improving every day 💡"
 ```
 
-<br clear="right"/>
+
 
 ---
 
@@ -127,5 +125,3 @@ class Lilia:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 </div>
-
-
